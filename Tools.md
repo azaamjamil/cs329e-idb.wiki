@@ -1,4 +1,9 @@
-* HTML was practical to construct the skeleton for each website. As a programming language that is used to make tables, headers, headings, etc, HTML is primarily used as the front-end of the website. Using HTML allows the programmer to embed content into each page such as videos and pictures. 
+This page talks about the tools that we used to create OfftheGlass.me
+
+## HTML
+* HTML was practical to construct the skeleton for each website 
+* As a programming language that is used to make tables, headers, headings, etc, HTML is primarily used as the front-end of the website 
+* Using HTML allows the programmer to embed content into each page such as videos and pictures. 
 
 * CSS was adopted to manipulate the HTML into a nicely looking format. It adds color and style to the website by referring to a .css file that held modifications. Thus, it presents each web page that refers to it with modifications such that all attributes are styled uniformly.  This is another program language that was used to develop the front end of the website. 
 
