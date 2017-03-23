@@ -1,10 +1,10 @@
-# My menu
-* [Title][title]
-* [Introduction][home]
-* [Overview][overview]
+# Menu
+### [Title][title]
+### [Introduction][home]
+### [Overview][overview]
 * [Hosting][hosting]
 * [Pillars][pillars]
-* [Tools][tools]
+### [Tools][tools]
 
 [title]: https://github.com/azaamjamil/azaamjamil.github.io/wiki/Title
 [home]: https://github.com/azaamjamil/azaamjamil.github.io/wiki/Introduction
