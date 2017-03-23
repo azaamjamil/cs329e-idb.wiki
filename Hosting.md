@@ -5,4 +5,4 @@ The CNAME file contains the following line of code.
 
 
 The NameCheap settings were updated to the following
-
+![](https://scontent-dft4-2.xx.fbcdn.net/v/t34.0-0/p280x280/17410432_10155000209909002_1315568724_n.png?oh=f718f9b94696348e3685e6c3fe6dccf5&oe=58D531CB)
