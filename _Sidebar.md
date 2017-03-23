@@ -2,8 +2,8 @@
 ### [Title][title]
 ### [Introduction][home]
 ### [Overview][overview]
-* [Hosting][hosting]
-* [Pillars][pillars]
+* ### [Hosting][hosting]
+* ### [Pillars][pillars]
 ### [Tools][tools]
 
 [title]: https://github.com/azaamjamil/azaamjamil.github.io/wiki/Title
