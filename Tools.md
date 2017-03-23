@@ -10,4 +10,4 @@
 
 * [Slack](www.slack.com) is advantageous for messaging other members of Off the Glass and can also be used to integrate GitHub. Whenever someone pushes, commits, or alters the GitHub repository, Slack will send a message to our group chat notifying us about the change. 
 
-* JavaScript
+* JavaScript is a high level scripting language. We implemented this programming language to show a slideshow in our splash page. By clicking on next/previous, the slideshow transitions to another picture. 
