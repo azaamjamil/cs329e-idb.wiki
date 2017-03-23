@@ -6,6 +6,6 @@
 
 * We used [GitHub](www.github.com) for collaborations for programming projects and to display the HTML files. GitHub was effective when our group worked away from each other or when we wanted to work on multiple things at once by designating tasks/pages for each person. GitHub allows simultaneous uploads and keeps the uploads organized. Another feature of GitHub that was utilized was the the task of hosting the website. More information on how GitHub was used to connect to Namecheap can be found in the Hosting section. Git was used in collaboration with GitHub to upload files and supervise revisions. Branches are used to control features and are closed once the features are incorporated with the master branch (or the branch that maintains final copies). 
 
-* [Bootstrap](http://getbootstrap.com) is 
+* [Bootstrap](http://getbootstrap.com) is a popular framework for HMTL, CSS, and Javascript
 
 * Slack
