@@ -1,6 +1,6 @@
 This page talks about the tools that we used to create OfftheGlass.me
 
-## HTML
+### HTML
 * HTML was practical to construct the skeleton for each website 
 * As a programming language that is used to make tables, headers, headings, etc, HTML is primarily used as the front-end of the website 
 * Using HTML allows the programmer to embed content into each page such as videos and pictures. 
