@@ -1,6 +1,6 @@
 * HTML was used to create the skeleton for each website. As a programming language that is used to make tables, headers, headings, etc, HTML is primarily used as the front-end of the website. Using HTML allows the programmer to embed content into each page such as videos and pictures. 
 
-* CSS was used to manipulate the HTML into a nicely looking format. It color to the website both literally and figuratively. We implemented CSS by referring to a .css file that held modifications. It presents each web page that refers to it with modifications such that all attributes can be styled similarly. This way, all tables can look the same. This is another program language that was used to develop the front end of the website. 
+* CSS was used to manipulate the HTML into a nicely looking format. It adds color and style to the website by referring to a .css file that held modifications. It presents each web page that refers to it with modifications such that all attributes can be styled similarly. This way, all tables can look the same. This is another program language that was used to develop the front end of the website. 
 
 * [Namecheap](https://www.namecheap.com) is another website that was used to find a domain name for this website. We used the service to obtain the name of this website, “offtheglass.me”. More information about this component can be found in the Hosting section such as how it was used to host our services and how it was connected to our GitHub repository. 
 
