@@ -2,7 +2,7 @@
 * [Title][title]
 * [Introduction][home]
 * [Overview][overview]
-* [Hosting][techdocs]
+* [Hosting][hosting]
 * [Pillars][pillars]
 * [Tools][tools]
 
