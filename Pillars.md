@@ -1,7 +1,7 @@
 Our website contains three pillars related to basketball: Coaches, Teams, and Players. Each player is linked to a team, and each team is linked to a coach. The teams have been split into the top 3 from each conference - Eastern and Western, and the top 3 players have been selected from each team. 
 
 ### Coaches 
-Coaches are classified by their teams, the length of their coaching careers, the year they started coaching, the number of championships they’ve led their team to, their aggregate records of wins and losses in the NBA, and their records of wins and losses from the most recent season. 
+Coaches are classified by their teams, the length of their coaching careers, the year they started coaching, the number of championships they’ve led their team to, their aggregate records of wins and losses in the NBA, and their records of wins and losses from the most recent season, if available. 
 
 An accompanying use case would be to determine the coaches that have led teams to the most victories among their conference.
 
