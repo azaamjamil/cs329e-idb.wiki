@@ -1,4 +1,4 @@
-Our website contains three pillars related to basketball: Coaches, Teams, and Players. Each player is linked to a team, and each team is linked to a coach. The teams have been split into the top 3 from each conference - Eastern and Western, and the top 3 players have been selected from each team. 
+****Our website contains three pillars related to basketball: Coaches, Teams, and Players. Each player is linked to a team, and each team is linked to a coach. The teams have been split into the top 3 from each conference - Eastern and Western, and the top 3 players have been selected from each team. 
 
 ### Coaches 
 Coaches are classified by their teams, the length of their coaching careers, the year they started coaching, the number of championships they’ve led their team to, their aggregate records of wins and losses in the NBA, and their records of wins and losses from the most recent season, if available. 
@@ -14,3 +14,7 @@ A use case relating to the player page would be to determine the players that ha
 Teams are classified by the number of championships they’ve won, as well as their biographical information. The biographical data includes the year the team was founded, the conference in which the team is positioned, the arena in which the team competes, the name of the team’s head coach, the division in which the team plays, and the dates of their championship victories. A general overview of the team’s background is included as well. 
 
 A use case here would be to determine the team that has won the most championships. 
+
+![](file:///C:/Users/Natasha/Pictures/bball%20diagram.PNG)
+
+As shown by the diagram, every player has a team and a coach, every team has a coach and players, and every coach has a team and players.
