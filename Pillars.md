@@ -18,3 +18,5 @@ A use case here would be to determine the team that has won the most championshi
 ![](https://scontent.xx.fbcdn.net/v/t34.0-0/p280x280/17495966_1650119301670137_369886507_n.png?_nc_ad=z-m&oh=be8300450f977b6b204908a2562d54f8&oe=58D6DFD3)
 
 As shown by the diagram, every player has a team and a coach, every team has a coach and players, and every coach has a team and players.
+
+# add use cases for sorting
