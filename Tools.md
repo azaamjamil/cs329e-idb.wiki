@@ -20,3 +20,5 @@ Slack is advantageous for messaging other members of Off the Glass and can also 
 
 ## JavaScript 
 Javascript is a high level scripting language. We implemented this programming language to show a slideshow in our splash page. The slideshow automatically reels through different photos. 
+# talk about how it's used to sort the tables and implemented in phase II
+
