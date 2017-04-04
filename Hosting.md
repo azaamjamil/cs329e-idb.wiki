@@ -7,5 +7,5 @@ The CNAME file contains the following line of code.
 
 The NameCheap settings were updated to the following
 
-![](https://drive.google.com/open?id=0B4PScCcyJzPcN3FBbzE1WjVtXzQ)
+![](https://github.com/azaamjamil/azaamjamil.github.io/blob/pics/Wiki_Files/updated_settings.png?raw=true)
 
