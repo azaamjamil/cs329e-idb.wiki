@@ -8,4 +8,5 @@ The CNAME file contains the following line of code.
 The NameCheap settings were updated to the following
 
 ![](https://goo.gl/photos/bcXQSxS4RAtxdMmP8)
+![](https://goo.gl/photos/bcXQSxS4RAtxdMmP8)
 
