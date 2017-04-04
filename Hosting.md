@@ -7,5 +7,5 @@ The CNAME file contains the following line of code.
 
 The NameCheap settings were updated to the following
 
-![](https://scontent.xx.fbcdn.net/v/t35.0-12/17474075_1648984388450295_1589793555_o.png?_nc_ad=z-m&oh=f8dead0ec0e1b762d6f25ce4f000fb68&oe=58D58C02)
+![](https://goo.gl/photos/bcXQSxS4RAtxdMmP8)
 
