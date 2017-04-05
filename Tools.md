@@ -19,6 +19,4 @@ Bootstrap is a popular framework for HMTL, CSS, and Javascript. We utilized the 
 Slack is advantageous for messaging other members of Off the Glass and can also be used to integrate GitHub. Whenever someone pushes, commits, or alters the GitHub repository, Slack will send a message to the group chat notifying us about the change. 
 
 ## JavaScript 
-Javascript is a high level scripting language. We implemented this programming language to show a slideshow in our splash page. The slideshow automatically reels through different photos. 
-# talk about how it's used to sort the tables and implemented in phase II
-
+Javascript is a high level scripting language. We implemented this programming language to show a slideshow in our splash page. The slideshow automatically reels through different photos. JavaScript was used to sort the tables through the use of jQuery. jQuery is a JavaScript library that was also used to create the paginations for the table pages.
