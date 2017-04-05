@@ -1,4 +1,4 @@
-This page talks about the tools that we used to create OfftheGlass.me
+This page talks about the tools that were implemented to construct OfftheGlass.me
 
 ## HTML
 HTML was practical to construct the skeleton for each website. As a programming language that is used to make tables, headers, headings, etc, HTML is primarily used as the front-end of the website. Using HTML allows the programmer to embed content into each page such as videos and pictures. 
@@ -16,7 +16,7 @@ We used GitHub for collaborations for programming projects and to display the HT
 Bootstrap is a popular framework for HMTL, CSS, and Javascript. We utilized the CSS for our bootstrap by integrating the file with the rest of the website. Some parts of the CSS did not look as appealing and caused problems such as alignment errors. To solve this problem, the file was edited to meet our standards. 
 
 ## [Slack](https://www.slack.com) 
-Slack is advantageous for messaging other members of Off the Glass and can also be used to integrate GitHub. Whenever someone pushes, commits, or alters the GitHub repository (including all branches), Slack will send a message to the group chat notifying us about the changes. 
+Slack is advantageous for messaging other members of Off the Glass and can also be used to integrate GitHub. Whenever someone pushes, commits, or alters the GitHub repository (including all branches), Slack will send a message to the group chat notifying us about the changes. Conversations about project specs were discussed using this messaging service as well debugging problems and possible solutions for how the user's visual experience for each webpage should be handled. 
 
 ## JavaScript 
-Javascript is a high level scripting language. We implemented this programming language to show a slideshow in our splash page. The slideshow automatically reels through different photos. JavaScript was used to sort the tables with the help of jQuery. jQuery is a JavaScript library that was also used to create the paginations for the table pages. 
+Javascript is a high level scripting language. We implemented this programming language to show a slideshow in our splash page. The slideshow automatically reels through different photos. JavaScript was used to sort the tables with the help of jQuery. jQuery is a JavaScript library that was also used to create the paginations and searching for the table pages. 
