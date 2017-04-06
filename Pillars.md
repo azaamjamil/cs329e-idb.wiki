@@ -18,5 +18,3 @@ A use case here would be to determine the team that has won the most championshi
 ![](https://github.com/azaamjamil/azaamjamil.github.io/blob/master/Wiki_Files/pillar_relations.png)
 
 As shown by the diagram, every player has a team and a coach, every team has a coach and players, and every coach has a team and players.
-
-# add use cases for sorting
