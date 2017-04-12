@@ -15,6 +15,6 @@ Teams are classified by the number of championships they’ve won, as well as th
 
 A use case here would be to determine the team that has won the most championships. 
 
-![](https://github.com/azaamjamil/azaamjamil.github.io/blob/master/Wiki_Files/pillar_relations.png)
+![](https://github.com/azaamjamil/cs329e-idb/blob/master/static/images/pillar_relations.png?raw=true)
 
 As shown by the diagram, every player has a team and a coach, every team has a coach and players, and every coach has a team and players.
