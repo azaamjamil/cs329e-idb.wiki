@@ -22,7 +22,7 @@ Slack is advantageous for messaging other members of Off the Glass and can also 
 Javascript is a high level scripting language. We implemented this programming language to show a slideshow in our splash page. The slideshow automatically reels through different photos. JavaScript was used to sort the tables with the help of jQuery. jQuery is a JavaScript library that was also used to create paginations and searching for each table page. 
 
 ## Flask
-Flask is a framework for python that was used to display our website as well as fix navigation issues. The file "app.py" is where the flask program is located. When the program is run, Flask is able to deploy the webpages offline. Look at [Hosting](https://github.com/azaamjamil/cs329e-idb/wiki/Hosting) for more information to how Flask was implemented to deploy the website online. Flask works with Werkzeug and Jinja2 (the next topic in this section) to run templates and work with HTML programs. Before Flask was implemented, links to other HTML files were hardcoded and the destination of each HTML page was coded as where the file was located in the project (as seen in Example1).     
+Flask is a framework for python that was used to display our website as well as fix navigation issues. The file "app.py" is where the flask program is located. When the program is run, Flask is able to deploy the webpages offline. Look at [Hosting](https://github.com/azaamjamil/cs329e-idb/wiki/Hosting) for more information to how Flask was implemented to deploy the website online. Flask works with Werkzeug and Jinja2 (the next topic in this section) to run templates and work with HTML programs. Before Flask was implemented, links to other HTML files were hardcoded and the destination of each HTML page was coded to where the file was located in the project (as seen in Example1).     
       
      Example1: /folder1/fileName.html     
      
@@ -34,11 +34,17 @@ However, Flask now allows the files to be referenced through app.py by calling t
     
      {{url_for("fileName")}}    
     
-This removes the need to know where each page is located related to the location of the present page. The HTML page only needs to href to the code mentioned above to navigate to the new webpage.
+This removes the need to know where each page is located related to the location of the present page. The HTML page only needs to href to the code mentioned above to navigate to the new webpage.  
 
 ## Jinja2
+Jinja2 is a template engine created for python programming. It is the bridge between HTML navigation and Flask. As referenced in Flask, Jinja2's syntax is used here   
+   
+     {{url_for("fileName")}}     
+     
+to reference HTML pages. Furthermore, another use for Jinja2 is an added security feature. It prevents cross-site scripting (XSS) attacks. XSS attacks are when hackers inject code to change the behavior of a webpage. The main use of Jinja2 was to be used in collaboration with Flask, and we saw no need to further protect our site. 
 
 ## [DigitalOcean](https://www.digitalocean.com)
+DigitalOcean is used to broadcast our website online. More information for how DigitalOcean was used to our website can be found in the [Hosting](https://github.com/azaamjamil/cs329e-idb/wiki/Hosting) section of the Wiki. 
 
 ## [PlanningPoker](https://play.planningpoker.com)
 
