@@ -29,4 +29,4 @@ Javascript is a high level scripting language. We implemented this programming l
 
 ## [PlanningPoker](https://play.planningpoker.com)
 
-## [SpeakDeck](https://speakerdeck.com)
+## [Speaker Deck](https://speakerdeck.com)
