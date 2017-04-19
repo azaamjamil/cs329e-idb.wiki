@@ -1,10 +1,10 @@
 This page talks about the tools that were implemented to construct OfftheGlass.me
 
 ## HTML
-HTML was practical to construct the skeleton for each website. As a programming language that is used to make tables, headers, headings, etc, HTML is primarily used as the front-end of the website. Using HTML allows the programmer to embed content into each page such as videos and pictures. 
+HTML was practical to construct the skeleton for each website. As a programming language that is used to make tables, headers, headings, etc, HTML is primarily used as the front-end of the website. Using HTML allows the programmer to embed content into each page such as videos and pictures. HTML was used in collaboration with Flask, Jinja2, CSS, and Javascript.
 
 ## CSS
-CSS was adopted to manipulate the HTML into a nicely looking format. It adds color and style to the website by referring to a .css file that held modifications. Thus, it presents each web page that refers to it with modifications such that all attributes are styled uniformly.  This is another program language that was used to develop the front end of the website. The CSS was used to format the navigation bar, tables, borders, text and media alignment, colors, and hovering capabilities. 
+CSS was adopted to manipulate the HTML into a nicely looking format. It adds color and style to the website by referring to a .css file that held modifications. Each HTML page refers to this file at the top of the file. Thus, it presents each web page that refers to it with modifications such that all attributes are styled uniformly. Furthermore, each HTML page has an option of creating it's own CSS that are not listed on the .css file that it refers to before. In this way, each page could look different from each other. This was avoided in this project because we wanted to follow a uniform look. HTML is another program language that was used to develop the front end of the website because it directly modifies what the user sees and interacts with. The CSS was used to format the navigation bar, tables, borders, text and media alignment, colors, and hovering capabilities of each webpage. 
 
 ## [Namecheap](https://www.namecheap.com) 
 Namecheap is a website that was used to find a domain name for this website. We used the service to obtain the name of this website, “offtheglass.me”. More information about this component can be found in the Hosting section such as how it was used to host our services and how it was connected to our GitHub repository. 
@@ -41,10 +41,10 @@ Jinja2 is a template engine created for python programming. It is the bridge bet
    
      {{url_for("fileName")}}     
      
-to reference HTML pages. Furthermore, another use for Jinja2 is an added security feature. It prevents cross-site scripting (XSS) attacks. XSS attacks are when hackers inject code to change the behavior of a webpage. The main use of Jinja2 was to be used in collaboration with Flask, and we saw no need to further protect our site. 
+to reference HTML pages. Furthermore, another use for Jinja2 is an added security feature. It prevents cross-site scripting (XSS) attacks. XSS attacks are when hackers inject code to change the behavior of a webpage. The main use of Jinja2 was to be used in collaboration with Flask, and we deemed the task of protecting our site as unnecessary and an unproductive use of time.
 
 ## [DigitalOcean](https://www.digitalocean.com)
-DigitalOcean is used to broadcast our website online. More information for how DigitalOcean was used to our website can be found in the [Hosting](https://github.com/azaamjamil/cs329e-idb/wiki/Hosting) section of the Wiki. 
+DigitalOcean is used to broadcast our website online and can be considered a step up from solely using NameCheap. More information for how DigitalOcean was used to our website can be found in the [Hosting](https://github.com/azaamjamil/cs329e-idb/wiki/Hosting) section of the Wiki. DigitalOcean is a cloud service that allows the website to be accessed on multiple computers at the same time. The company accomplishes this by hybridizing two concepts: web hosting and virtual servers. 
 
 ## [PlanningPoker](https://play.planningpoker.com)
 
