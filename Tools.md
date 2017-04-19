@@ -20,3 +20,13 @@ Slack is advantageous for messaging other members of Off the Glass and can also 
 
 ## JavaScript 
 Javascript is a high level scripting language. We implemented this programming language to show a slideshow in our splash page. The slideshow automatically reels through different photos. JavaScript was used to sort the tables with the help of jQuery. jQuery is a JavaScript library that was also used to create paginations and searching for each table page. 
+
+## Flask
+
+## Jinja
+
+## [DigitalOcean](https://www.digitalocean.com)
+
+## [PlanningPoker](https://play.planningpoker.com)
+
+## [SpeakDeck](https://speakerdeck.com)
