@@ -43,3 +43,11 @@ Our estimate for this step was 20 hours.
 11.	Use PlanITPoker to track our progress: We used the site to generate user stories, and help us to track our progress. 
 
 Our estimate for this step was 4 hours. 
+
+12.	Implement Flask: We created a python file and imported the Flask module, which is now being used for our site's back-end implementation.
+
+Our estimate for this step was 8 hours. 
+
+13.	Host our site on Digital Ocean: Our site, which was initially being hosted on Github Pages, is now being hosted using Digital Ocean.
+
+Our estimate for this step was 10 hours. 
