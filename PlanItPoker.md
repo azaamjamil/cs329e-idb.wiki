@@ -27,6 +27,7 @@ Our estimate for this step was 12 hours.
 7.	Implement sort: Use a jQuery library to add the ability for users to sort the tables containing every instance of each pillar. Each instance may be sorted in either ascending or descending order by all five attributes.
 
 Our estimate for this step was 8 hours.
+
 8.	Implement search: Use a jQuery library to add the ability for users to perform a live search, narrowing down results with each character entered into the search bar.
 
 Our estimate for this step was 12 hours.
