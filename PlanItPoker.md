@@ -1,4 +1,4 @@
-##User Stories
+#User Stories
 
 1.	Research information to put on our website: retrieve data from NBA and ESPN websites regarding team information and overall statistics, coach information and records, and player statistics regarding points per game, turnovers, assists, and blocks. We also obtained information for all three pillars regarding the number of championships they won or led their team to.                  
                                                                                          
