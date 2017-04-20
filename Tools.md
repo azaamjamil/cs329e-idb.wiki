@@ -51,6 +51,9 @@ to reference HTML pages. Furthermore, another use for Jinja2 is an added securit
 DigitalOcean is used to broadcast our website online and can be considered a step up from solely using NameCheap. More information for how DigitalOcean was used to our website can be found in the [Hosting](https://github.com/azaamjamil/cs329e-idb/wiki/Hosting) section of the Wiki. DigitalOcean is a cloud service that allows the website to be accessed on multiple computers at the same time. The company accomplishes this by hybridizing two concepts: web hosting and virtual servers. DigitalOcean is a part of the back-end development.
 
 ## [PlanningPoker](https://play.planningpoker.com)
-PlanningPoker was used as a back-end development and it was used to 
+PlanningPoker was used as a back-end development and it was used to create user stories and estimate how long each would take to complete. Then you can edit the time with the actual value of how long each actually took. This tool is also part of back-end development.
 
 ## [Speaker Deck](https://speakerdeck.com)
+Speaker Deck is an online presentation tool. It was used to present the website in a powerpoint format that included the features of our website, critiques of our website, and critiques of another person's website. This is a presentation tool and not a development tool, so it is neither front-end nor back-end.     
+   
+This is the link to our presentation on Speaker Deck: []()
