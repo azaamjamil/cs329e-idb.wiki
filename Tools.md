@@ -56,4 +56,4 @@ PlanningPoker was used as a back-end development and it was used to create user 
 ## [Speaker Deck](https://speakerdeck.com)
 Speaker Deck is an online presentation tool. It was used to present the website in a powerpoint format that included the features of our website, critiques of our website, and critiques of another person's website. This is a presentation tool and not a development tool, so it is neither front-end nor back-end.     
    
-This is the link to our presentation on Speaker Deck: []()
+This is the link to our presentation on Speaker Deck: [](https://speakerdeck.com/vb5947/offtheglasspresentation)
